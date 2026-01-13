@@ -1,0 +1,3 @@
+com.aspen.middleware.datasource.config.DataSourceConfig
+com.aspen.middleware.datasource.config.MyBatisMiddlewareAutoConfiguration
+com.aspen.middleware.datasource.config.AspectAutoConfiguration

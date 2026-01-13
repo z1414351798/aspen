@@ -1,0 +1,74 @@
+{
+  "groups": [
+    {
+      "name": "middleware.datasource.read",
+      "type": "com.aspen.middleware.datasource.properties.ReadBaseDataSourceProperties",
+      "sourceType": "com.aspen.middleware.datasource.properties.ReadBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.write",
+      "type": "com.aspen.middleware.datasource.properties.WriteBaseDataSourceProperties",
+      "sourceType": "com.aspen.middleware.datasource.properties.WriteBaseDataSourceProperties"
+    },
+    {
+      "name": "mybatis.middleware",
+      "type": "com.aspen.middleware.datasource.properties.MyBatisMiddlewareProperties",
+      "sourceType": "com.aspen.middleware.datasource.properties.MyBatisMiddlewareProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "middleware.datasource.read.driver-class-name",
+      "type": "java.lang.String",
+      "sourceType": "com.aspen.middleware.datasource.properties.ReadBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.read.password",
+      "type": "java.lang.String",
+      "sourceType": "com.aspen.middleware.datasource.properties.ReadBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.read.urls",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "com.aspen.middleware.datasource.properties.ReadBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.read.username",
+      "type": "java.lang.String",
+      "sourceType": "com.aspen.middleware.datasource.properties.ReadBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.write.driver-class-name",
+      "type": "java.lang.String",
+      "sourceType": "com.aspen.middleware.datasource.properties.WriteBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.write.password",
+      "type": "java.lang.String",
+      "sourceType": "com.aspen.middleware.datasource.properties.WriteBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.write.url",
+      "type": "java.lang.String",
+      "sourceType": "com.aspen.middleware.datasource.properties.WriteBaseDataSourceProperties"
+    },
+    {
+      "name": "middleware.datasource.write.username",
+      "type": "java.lang.String",
+      "sourceType": "com.aspen.middleware.datasource.properties.WriteBaseDataSourceProperties"
+    },
+    {
+      "name": "mybatis.middleware.mapper-locations",
+      "type": "java.lang.String[]",
+      "description": "mapper xml 路径 支持多个",
+      "sourceType": "com.aspen.middleware.datasource.properties.MyBatisMiddlewareProperties"
+    },
+    {
+      "name": "mybatis.middleware.type-aliases-package",
+      "type": "java.lang.String",
+      "description": "实体别名包 支持多个",
+      "sourceType": "com.aspen.middleware.datasource.properties.MyBatisMiddlewareProperties"
+    }
+  ],
+  "hints": []
+}

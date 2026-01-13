@@ -1,0 +1,13 @@
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/aspect/ForceMasterAspect.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/aspect/ReadWriteSplitAspect.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/config/AspectAutoConfiguration.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/config/DataSourceConfig.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/config/ForceMaster.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/config/MyBatisMiddlewareAutoConfiguration.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/enums/DbType.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/holder/DbContextHolder.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/interceptor/SqlRoutingInterceptor.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/properties/BaseDataSourceProperties.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/properties/MyBatisMiddlewareProperties.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/properties/ReadBaseDataSourceProperties.java
+/Users/andrea/Desktop/Java/aspen/middleware-datasource/src/main/java/com/aspen/middleware/datasource/properties/WriteBaseDataSourceProperties.java
